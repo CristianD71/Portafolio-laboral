@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristian Pastén | Portafolio Tech</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="main-nav">
+    <div class="logo">CP<span>.</span></div> 
+    <nav>
+        <a href="#"><i class="fa-solid fa-house"></i></a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="https://github.com/CristianD71" target="_blank">GitHub</a>
+    </nav>
+</header>
+
+
+
+<!-- Carrusel de imagenes-->
+<section class="portfolio-carousel" d-flex flex-column flex-lg-row align-items-center justify-content-center>
+    <div class="hero-text">
+        <h1 class="text-3d">CRISTIAN<br>PASTÉN</h1>
+        <p class="dev-tag">FULL STACK DEVELOPER</p>
+    </div>
+
+    <div class="ui-card carousel-frame">
+        <div class="ui-card-inner">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="Quien soy/1.jpg" class="d-block w-100" alt="QuienSoy">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Quien soy/2.jpg" class="d-block w-100" alt="MyTrayectoria">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Quien soy/3.jpg" class="d-block w-100" alt="MiMayorLogroTecnico">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Quien soy/4.jpg" class="d-block w-100" alt="ValorAgregado">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Quien soy/5.jpg" class="d-block w-100" alt="InvitacionFinal">
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<div class="container"> 
+  <div class="container"> 
+    <section id="proyectos" class="projects-grid">
+        <h2 class="section-title">Proyectos Destacados</h2>
+
+        <div class="ui-card">
+            <div class="ui-card-inner">
+                <h3>CrissBank | Simulador Financiero</h3>
+                <p class="project-description">
+                    <strong>El Desafío:</strong> Desarrollar una interfaz interactiva que gestione operaciones bancarias en tiempo real, enfocándose en la manipulación del DOM y la experiencia de usuario.<br>
+                    <strong>La Solución:</strong> Aplicación desarrollada íntegramente con <strong>JavaScript</strong>. Implementación de lógica para validación de usuarios, gestión de saldos y persistencia de datos local.
+                </p>
+                <img src="img proyectos/crissbank.jpg" class="project-img-ui" alt="CrissBank">
+                <div class="tags-container">
+                    <span class="tag">JavaScript (ES6+)</span>
+                    <span class="tag">HTML5 / CSS3</span>
+                    <span class="tag">DOM Manipulation</span>
+                </div>
+                <a href="https://github.com/CristianD71/CrissBank" class="btn-ui" target="_blank">
+                    <span class="btn-content">Ver Repositorio</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="ui-card">
+            <div class="ui-card-inner">
+                <h3>Nexus Gear | Gestión de Inventario</h3>
+                <p class="project-description">
+                    <strong>El Desafío:</strong> Desarrollar una solución robusta para el control de existencias, aplicando una arquitectura escalable y manejo seguro de datos.<br>
+                    <strong>La Solución:</strong> Sistema basado en el patrón <strong>DAO (Data Access Object)</strong> con Java EE, permitiendo una separación clara entre lógica de negocio y persistencia en MySQL.
+                </p>
+                <img src="img proyectos/NexusGear.png" class="project-img-ui" alt="Nexus Gear">
+                <div class="tags-container">
+                    <span class="tag">Java EE</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">JSP / Servlets</span>
+                </div>
+
+                <div class="project-actions">
+                    <a href="https://github.com/CristianD71/Proyecto_final_modulo_5" class="btn-ui" target="_blank">
+                    <span class="btn-content">Ver Repositorio</span>
+                </a>
+    <a href="javascript:void(0)" class="btn-case-study" onclick="openCaseStudy(event)">Caso de Estudio</a>
+    </div>
+            </div>
+        </div>
+
+        <div class="ui-card">
+            <div class="ui-card-inner">
+                <h3>Panadería Rodrigo | Gestión Eficiente</h3>
+                <p class="project-description">
+                    <strong>El Desafío:</strong> Crear una herramienta de organización lógica que garantice la integridad de los datos mediante pruebas rigurosas.<br>
+                    <strong>La Solución:</strong> Desarrollo en Java con enfoque en <strong>Calidad de Software</strong>. Suite completa de <strong>JUnit Testing</strong> y documentación automatizada con <strong>Javadoc</strong>.
+                </p>
+                <img src="img proyectos/Panaderia vista Administrador (El roro).png" class="project-img-ui" alt="Panadería Rodrigo">
+                <div class="tags-container">
+                    <span class="tag">Java SE</span>
+                    <span class="tag">JUnit 5</span>
+                    <span class="tag">Maven</span>
+                </div>
+                <a href="https://github.com/CristianD71/Proyecto-final-modulo-6" class="btn-ui" target="_blank">
+                    <span class="btn-content">Ver Repositorio</span>
+                </a>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+
+
+    <section id="sobre-mi" class="about-section">
+        <h2>Sobre mí</h2>
+        <p style="font-size: 1.25rem; line-height: 1.6;"> Estudiante de programación especificamente cursando bootcamp de Java Full Stack. Apasionado por el descubrimiento de nuevas tecnologias y entendimientos de la misma, la eficiencia del código y el diseño minimalista. Enfocado en crear soluciones tecnológicas que resuelvan problemas reales de personas/usurios comunes y corrientes mediante el uso de arquitecturas limpias y despliegues ágiles con capacidad de trabajo en equipo, flexibilidad al aprendizaje con diferentes tecnicas, capacidad para decidir y empatía al momento de decidir, siempre pensando en lo mejor de todos los angulos de vista para el usuario. Totalmente enfocado en dar un servicio satisfactorio a mi propia empresa y clientes.</p>
+    </section>
+
+<div class="social-links mt-4">
+    <a href="https://github.com/CristianD71" target="_blank" class="social-icon">
+        <i class="fab fa-github"></i> GitHub
+    </a>
+    <a href="TU_LINK_DE_LINKEDIN" target="_blank" class="social-icon">
+        <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+</div>
+
+</div>
+
+
+
+
+
+<div class="jp-matrix">
+  <span>ア</span><span>イ</span><span>ウ</span><span>エ</span><span>オ</span
+  ><span>カ</span><span>キ</span><span>ク</span><span>ケ</span><span>コ</span
+  ><span>サ</span><span>シ</span><span>ス</span><span>セ</span><span>ソ</span
+  ><span>タ</span><span>チ</span><span>ツ</span><span>テ</span><span>ト</span
+  ><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span><span>ノ</span
+  ><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span><span>ホ</span
+  ><span>マ</span><span>ミ</span><span>ム</span><span>メ</span><span>モ</span
+  ><span>ヤ</span><span>ユ</span><span>ヨ</span><span>ラ</span><span>リ</span
+  ><span>ル</span><span>レ</span><span>ロ</span><span>ワ</span><span>ヲ</span
+  ><span>ン</span><span>ガ</span><span>ギ</span><span>グ</span><span>ゲ</span
+  ><span>ゴ</span><span>ザ</span><span>ジ</span><span>ズ</span><span>ゼ</span
+  ><span>ゾ</span><span>ダ</span><span>ヂ</span><span>ヅ</span><span>デ</span
+  ><span>ド</span><span>バ</span><span>ビ</span><span>ブ</span><span>ベ</span
+  ><span>ボ</span><span>パ</span><span>ピ</span><span>プ</span><span>ペ</span
+  ><span>ポ</span><span>ア</span><span>イ</span><span>ウ</span><span>エ</span
+  ><span>オ</span><span>カ</span><span>キ</span><span>ク</span><span>ケ</span
+  ><span>コ</span><span>サ</span><span>シ</span><span>ス</span><span>セ</span
+  ><span>ソ</span><span>タ</span><span>チ</span><span>ツ</span><span>テ</span
+  ><span>ト</span><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span
+  ><span>ノ</span><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span
+  ><span>ホ</span> <span>ア</span><span>イ</span><span>ウ</span><span>エ</span
+  ><span>オ</span><span>カ</span><span>キ</span><span>ク</span><span>ケ</span
+  ><span>コ</span><span>サ</span><span>シ</span><span>ス</span><span>セ</span
+  ><span>ソ</span><span>タ</span><span>チ</span><span>ツ</span><span>テ</span
+  ><span>ト</span><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span
+  ><span>ノ</span><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span
+  ><span>ホ</span><span>マ</span><span>ミ</span><span>ム</span><span>メ</span
+  ><span>モ</span><span>ヤ</span><span>ユ</span><span>ヨ</span><span>ラ</span
+  ><span>リ</span><span>ル</span><span>レ</span><span>ロ</span><span>ワ</span
+  ><span>ヲ</span><span>ン</span><span>ガ</span><span>ギ</span><span>グ</span
+  ><span>ゲ</span><span>ゴ</span><span>ザ</span><span>ジ</span><span>ズ</span
+  ><span>ゼ</span><span>ゾ</span><span>ダ</span><span>ヂ</span><span>ヅ</span
+  ><span>デ</span><span>ド</span><span>バ</span><span>ビ</span><span>ブ</span
+  ><span>ベ</span><span>ボ</span><span>パ</span><span>ピ</span><span>プ</span
+  ><span>ペ</span><span>ポ</span><span>ア</span><span>イ</span><span>ウ</span
+  ><span>エ</span><span>オ</span><span>カ</span><span>キ</span><span>ク</span
+  ><span>ケ</span><span>コ</span><span>サ</span><span>シ</span><span>ス</span
+  ><span>セ</span><span>ソ</span><span>タ</span><span>チ</span><span>ツ</span
+  ><span>テ</span><span>ト</span><span>ナ</span><span>ニ</span><span>ヌ</span
+  ><span>ネ</span><span>ノ</span><span>ハ</span><span>ヒ</span><span>フ</span
+  ><span>ヘ</span><span>ホ</span> <span>ア</span><span>イ</span><span>ウ</span
+  ><span>エ</span><span>オ</span><span>カ</span><span>キ</span><span>ク</span
+  ><span>ケ</span><span>コ</span><span>サ</span><span>シ</span><span>ス</span
+  ><span>セ</span><span>ソ</span><span>タ</span><span>チ</span><span>ツ</span
+  ><span>テ</span><span>ト</span><span>ナ</span><span>ニ</span><span>ヌ</span
+  ><span>ネ</span><span>ノ</span><span>ハ</span><span>ヒ</span><span>フ</span
+  ><span>ヘ</span><span>ホ</span><span>マ</span><span>ミ</span><span>ム</span
+  ><span>メ</span><span>モ</span><span>ヤ</span><span>ユ</span><span>ヨ</span
+  ><span>ラ</span><span>リ</span><span>ル</span><span>レ</span><span>ロ</span
+  ><span>ワ</span><span>ヲ</span><span>ン</span><span>ガ</span><span>ギ</span
+  ><span>グ</span><span>ゲ</span><span>ゴ</span><span>ザ</span><span>ジ</span
+  ><span>ズ</span><span>ゼ</span><span>ゾ</span><span>ダ</span><span>ヂ</span
+  ><span>ヅ</span><span>デ</span><span>ド</span><span>バ</span><span>ビ</span
+  ><span>ブ</span><span>ベ</span><span>ボ</span><span>パ</span><span>ピ</span
+  ><span>プ</span><span>ペ</span><span>ポ</span><span>ア</span><span>イ</span
+  ><span>ウ</span><span>エ</span><span>オ</span><span>カ</span><span>キ</span
+  ><span>ク</span><span>ケ</span><span>コ</span><span>サ</span><span>シ</span
+  ><span>ス</span><span>セ</span><span>ソ</span><span>タ</span><span>チ</span
+  ><span>ツ</span><span>テ</span><span>ト</span><span>ナ</span><span>ニ</span
+  ><span>ヌ</span><span>ネ</span><span>ノ</span><span>ハ</span><span>ヒ</span
+  ><span>フ</span><span>ヘ</span><span>ホ</span> <span>ア</span><span>イ</span
+  ><span>ウ</span><span>エ</span><span>オ</span><span>カ</span><span>キ</span
+  ><span>ク</span><span>ケ</span><span>コ</span><span>サ</span><span>シ</span
+  ><span>ス</span><span>セ</span><span>ソ</span><span>タ</span><span>チ</span
+  ><span>ツ</span><span>テ</span><span>ト</span><span>ナ</span><span>ニ</span
+  ><span>ヌ</span><span>ネ</span><span>ノ</span><span>ハ</span><span>ヒ</span
+  ><span>フ</span><span>ヘ</span><span>ホ</span><span>マ</span><span>ミ</span
+  ><span>ム</span><span>メ</span><span>モ</span><span>ヤ</span><span>ユ</span
+  ><span>ヨ</span><span>ラ</span><span>リ</span><span>ル</span><span>レ</span
+  ><span>ロ</span><span>ワ</span><span>ヲ</span><span>ン</span><span>ガ</span
+  ><span>ギ</span><span>グ</span><span>ゲ</span><span>ゴ</span><span>ザ</span
+  ><span>ジ</span><span>ズ</span><span>ゼ</span><span>ゾ</span><span>ダ</span
+  ><span>ヂ</span><span>ヅ</span><span>デ</span><span>ド</span><span>バ</span
+  ><span>ビ</span><span>ブ</span><span>ベ</span><span>ボ</span><span>パ</span
+  ><span>ピ</span><span>プ</span><span>ペ</span><span>ポ</span><span>ア</span
+  ><span>イ</span><span>ウ</span><span>エ</span><span>オ</span><span>カ</span
+  ><span>キ</span><span>ク</span><span>ケ</span><span>コ</span><span>サ</span
+  ><span>シ</span><span>ス</span><span>セ</span><span>ソ</span><span>タ</span
+  ><span>チ</span><span>ツ</span><span>テ</span><span>ト</span><span>ナ</span
+  ><span>ニ</span><span>ヌ</span><span>ネ</span><span>ノ</span><span>ハ</span
+  ><span>ヒ</span><span>フ</span><span>ヘ</span><span>ホ</span> <span>ア</span
+  ><span>イ</span><span>ウ</span><span>エ</span><span>オ</span><span>カ</span
+  ><span>キ</span><span>ク</span><span>ケ</span><span>コ</span><span>サ</span
+  ><span>シ</span><span>ス</span><span>セ</span><span>ソ</span><span>タ</span
+  ><span>チ</span><span>ツ</span><span>テ</span><span>ト</span><span>ナ</span
+  ><span>ニ</span><span>ヌ</span><span>ネ</span><span>ノ</span><span>ハ</span
+  ><span>ヒ</span><span>フ</span><span>ヘ</span><span>ホ</span><span>マ</span
+  ><span>ミ</span><span>ム</span><span>メ</span><span>モ</span><span>ヤ</span
+  ><span>ユ</span><span>ヨ</span><span>ラ</span><span>リ</span><span>ル</span
+  ><span>レ</span><span>ロ</span><span>ワ</span><span>ヲ</span><span>ン</span
+  ><span>ガ</span><span>ギ</span><span>グ</span><span>ゲ</span><span>ゴ</span
+  ><span>ザ</span><span>ジ</span><span>ズ</span><span>ゼ</span><span>ゾ</span
+  ><span>ダ</span><span>ヂ</span><span>ヅ</span><span>デ</span><span>ド</span
+  ><span>バ</span><span>ビ</span><span>ブ</span><span>ベ</span><span>ボ</span
+  ><span>パ</span><span>ピ</span><span>プ</span><span>ペ</span><span>ポ</span
+  ><span>ア</span><span>イ</span><span>ウ</span><span>エ</span><span>オ</span
+  ><span>カ</span><span>キ</span><span>ク</span><span>ケ</span><span>コ</span
+  ><span>サ</span><span>シ</span><span>ス</span><span>セ</span><span>ソ</span
+  ><span>タ</span><span>チ</span><span>ツ</span><span>テ</span><span>ト</span
+  ><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span><span>ノ</span
+  ><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span><span>ホ</span>
+  <span>ア</span><span>イ</span><span>ウ</span><span>エ</span><span>オ</span
+  ><span>カ</span><span>キ</span><span>ク</span><span>ケ</span><span>コ</span
+  ><span>サ</span><span>シ</span><span>ス</span><span>セ</span><span>ソ</span
+  ><span>タ</span><span>チ</span><span>ツ</span><span>テ</span><span>ト</span
+  ><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span><span>ノ</span
+  ><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span><span>ホ</span
+  ><span>マ</span><span>ミ</span><span>ム</span><span>メ</span><span>モ</span
+  ><span>ヤ</span><span>ユ</span><span>ヨ</span><span>ラ</span><span>リ</span
+  ><span>ル</span><span>レ</span><span>ロ</span><span>ワ</span><span>ヲ</span
+  ><span>ン</span><span>ガ</span><span>ギ</span><span>グ</span><span>ゲ</span
+  ><span>ゴ</span><span>ザ</span><span>ジ</span><span>ズ</span><span>ゼ</span
+  ><span>ゾ</span><span>ダ</span><span>ヂ</span><span>ヅ</span><span>デ</span
+  ><span>ド</span><span>バ</span><span>ビ</span><span>ブ</span><span>ベ</span
+  ><span>ボ</span><span>パ</span><span>ピ</span><span>プ</span><span>ペ</span
+  ><span>ポ</span><span>ア</span><span>イ</span><span>ウ</span><span>エ</span
+  ><span>オ</span><span>カ</span><span>キ</span><span>ク</span><span>ケ</span
+  ><span>コ</span><span>サ</span><span>シ</span><span>ス</span><span>セ</span
+  ><span>ソ</span><span>タ</span><span>チ</span><span>ツ</span><span>テ</span
+  ><span>ト</span><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span
+  ><span>ノ</span><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span
+  ><span>ホ</span> <span>ア</span><span>イ</span><span>ウ</span><span>エ</span
+  ><span>オ</span><span>カ</span><span>キ</span><span>ク</span><span>ケ</span
+  ><span>コ</span><span>サ</span><span>シ</span><span>ス</span><span>セ</span
+  ><span>ソ</span><span>タ</span><span>チ</span><span>ツ</span><span>テ</span
+  ><span>ト</span><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span
+  ><span>ノ</span><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span
+  ><span>ホ</span><span>マ</span><span>ミ</span><span>ム</span><span>メ</span
+  ><span>モ</span><span>ヤ</span><span>ユ</span><span>ヨ</span><span>ラ</span
+  ><span>リ</span><span>ル</span><span>レ</span><span>ロ</span><span>ワ</span
+  ><span>ヲ</span><span>ン</span><span>ガ</span><span>ギ</span><span>グ</span
+  ><span>ゲ</span><span>ゴ</span><span>ザ</span><span>ジ</span><span>ズ</span
+  ><span>ゼ</span><span>ゾ</span><span>ダ</span><span>ヂ</span><span>ヅ</span
+  ><span>デ</span><span>ド</span><span>バ</span><span>ビ</span><span>ブ</span
+  ><span>ベ</span><span>ボ</span><span>パ</span><span>ピ</span><span>プ</span
+  ><span>ペ</span><span>ポ</span><span>ア</span><span>イ</span><span>ウ</span
+  ><span>エ</span><span>オ</span><span>カ</span><span>キ</span><span>ク</span
+  ><span>ケ</span><span>コ</span><span>サ</span><span>シ</span><span>ス</span
+  ><span>セ</span><span>ソ</span><span>タ</span><span>チ</span><span>ツ</span
+  ><span>テ</span><span>ト</span><span>ナ</span><span>ニ</span><span>ヌ</span
+  ><span>ネ</span><span>ノ</span><span>ハ</span><span>ヒ</span><span>フ</span
+  ><span>ヘ</span><span>ホ</span> <span>ア</span><span>イ</span><span>ウ</span
+  ><span>エ</span><span>オ</span><span>カ</span><span>キ</span><span>ク</span
+  ><span>ケ</span><span>コ</span><span>サ</span><span>シ</span><span>ス</span
+  ><span>セ</span><span>ソ</span><span>タ</span><span>チ</span><span>ツ</span
+  ><span>テ</span><span>ト</span><span>ナ</span><span>ニ</span><span>ヌ</span
+  ><span>ネ</span><span>ノ</span><span>ハ</span><span>ヒ</span><span>フ</span
+  ><span>ヘ</span><span>ホ</span><span>マ</span><span>ミ</span><span>ム</span
+  ><span>メ</span><span>モ</span><span>ヤ</span><span>ユ</span><span>ヨ</span
+  ><span>ラ</span><span>リ</span><span>ル</span><span>レ</span><span>ロ</span
+  ><span>ワ</span><span>ヲ</span><span>ン</span><span>ガ</span><span>ギ</span
+  ><span>グ</span><span>ゲ</span><span>ゴ</span><span>ザ</span><span>ジ</span
+  ><span>ズ</span><span>ゼ</span><span>ゾ</span><span>ダ</span><span>ヂ</span
+  ><span>ヅ</span><span>デ</span><span>ド</span><span>バ</span><span>ビ</span
+  ><span>ブ</span><span>ベ</span><span>ボ</span><span>パ</span><span>ピ</span
+  ><span>プ</span><span>ペ</span><span>ポ</span><span>ア</span><span>イ</span
+  ><span>ウ</span><span>エ</span><span>オ</span><span>カ</span><span>キ</span
+  ><span>ク</span><span>ケ</span><span>コ</span><span>サ</span><span>シ</span
+  ><span>ス</span><span>セ</span><span>ソ</span><span>タ</span><span>チ</span
+  ><span>ツ</span><span>テ</span><span>ト</span><span>ナ</span><span>ニ</span
+  ><span>ヌ</span><span>ネ</span><span>ノ</span><span>ハ</span><span>ヒ</span
+  ><span>フ</span><span>ヘ</span><span>ホ</span> <span>ア</span><span>イ</span
+  ><span>ウ</span><span>エ</span><span>オ</span><span>カ</span><span>キ</span
+  ><span>ク</span><span>ケ</span><span>コ</span><span>サ</span><span>シ</span
+  ><span>ス</span><span>セ</span><span>ソ</span><span>タ</span><span>チ</span
+  ><span>ツ</span><span>テ</span><span>ト</span><span>ナ</span><span>ニ</span
+  ><span>ヌ</span><span>ネ</span><span>ノ</span><span>ハ</span><span>ヒ</span
+  ><span>フ</span><span>ヘ</span><span>ホ</span><span>マ</span><span>ミ</span
+  ><span>ム</span><span>メ</span><span>モ</span><span>ヤ</span><span>ユ</span
+  ><span>ヨ</span><span>ラ</span><span>リ</span><span>ル</span><span>レ</span
+  ><span>ロ</span><span>ワ</span><span>ヲ</span><span>ン</span><span>ガ</span
+  ><span>ギ</span><span>グ</span><span>ゲ</span><span>ゴ</span><span>ザ</span
+  ><span>ジ</span><span>ズ</span><span>ゼ</span><span>ゾ</span><span>ダ</span
+  ><span>ヂ</span><span>ヅ</span><span>デ</span><span>ド</span><span>バ</span
+  ><span>ビ</span><span>ブ</span><span>ベ</span><span>ボ</span><span>パ</span
+  ><span>ピ</span><span>プ</span><span>ペ</span><span>ポ</span><span>ア</span
+  ><span>イ</span><span>ウ</span><span>エ</span><span>オ</span><span>カ</span
+  ><span>キ</span><span>ク</span><span>ケ</span><span>コ</span><span>サ</span
+  ><span>シ</span><span>ス</span><span>セ</span><span>ソ</span><span>タ</span
+  ><span>チ</span><span>ツ</span><span>テ</span><span>ト</span><span>ナ</span
+  ><span>ニ</span><span>ヌ</span><span>ネ</span><span>ノ</span><span>ハ</span
+  ><span>ヒ</span><span>フ</span><span>ヘ</span><span>ホ</span> <span>ア</span
+  ><span>イ</span><span>ウ</span><span>エ</span><span>オ</span><span>カ</span
+  ><span>キ</span><span>ク</span><span>ケ</span><span>コ</span><span>サ</span
+  ><span>シ</span><span>ス</span><span>セ</span><span>ソ</span><span>タ</span
+  ><span>チ</span><span>ツ</span><span>テ</span><span>ト</span><span>ナ</span
+  ><span>ニ</span><span>ヌ</span><span>ネ</span><span>ノ</span><span>ハ</span
+  ><span>ヒ</span><span>フ</span><span>ヘ</span><span>ホ</span><span>マ</span
+  ><span>ミ</span><span>ム</span><span>メ</span><span>モ</span><span>ヤ</span
+  ><span>ユ</span><span>ヨ</span><span>ラ</span><span>リ</span><span>ル</span
+  ><span>レ</span><span>ロ</span><span>ワ</span><span>ヲ</span><span>ン</span
+  ><span>ガ</span><span>ギ</span><span>グ</span><span>ゲ</span><span>ゴ</span
+  ><span>ザ</span><span>ジ</span><span>ズ</span><span>ゼ</span><span>ゾ</span
+  ><span>ダ</span><span>ヂ</span><span>ヅ</span><span>デ</span><span>ド</span
+  ><span>バ</span><span>ビ</span><span>ブ</span><span>ベ</span><span>ボ</span
+  ><span>パ</span><span>ピ</span><span>プ</span><span>ペ</span><span>ポ</span
+  ><span>ア</span><span>イ</span><span>ウ</span><span>エ</span><span>オ</span
+  ><span>カ</span><span>キ</span><span>ク</span><span>ケ</span><span>コ</span
+  ><span>サ</span><span>シ</span><span>ス</span><span>セ</span><span>ソ</span
+  ><span>タ</span><span>チ</span><span>ツ</span><span>テ</span><span>ト</span
+  ><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span><span>ノ</span
+  ><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span><span>ホ</span>
+  <span>ア</span><span>イ</span><span>ウ</span><span>エ</span><span>オ</span
+  ><span>カ</span><span>キ</span><span>ク</span><span>ケ</span><span>コ</span
+  ><span>サ</span><span>シ</span><span>ス</span><span>セ</span><span>ソ</span
+  ><span>タ</span><span>チ</span><span>ツ</span><span>テ</span><span>ト</span
+  ><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span><span>ノ</span
+  ><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span><span>ホ</span
+  ><span>マ</span><span>ミ</span><span>ム</span><span>メ</span><span>モ</span
+  ><span>ヤ</span><span>ユ</span><span>ヨ</span><span>ラ</span><span>リ</span
+  ><span>ル</span><span>レ</span><span>ロ</span><span>ワ</span><span>ヲ</span
+  ><span>ン</span><span>ガ</span><span>ギ</span><span>グ</span><span>ゲ</span
+  ><span>ゴ</span><span>ザ</span><span>ジ</span><span>ズ</span><span>ゼ</span
+  ><span>ゾ</span><span>ダ</span><span>ヂ</span><span>ヅ</span><span>デ</span
+  ><span>ド</span><span>バ</span><span>ビ</span><span>ブ</span><span>ベ</span
+  ><span>ボ</span><span>パ</span><span>ピ</span><span>プ</span><span>ペ</span
+  ><span>ポ</span><span>ア</span><span>イ</span><span>ウ</span><span>エ</span
+  ><span>オ</span><span>カ</span><span>キ</span><span>ク</span><span>ケ</span
+  ><span>コ</span><span>サ</span><span>シ</span><span>ス</span><span>セ</span
+  ><span>ソ</span><span>タ</span><span>チ</span><span>ツ</span><span>テ</span
+  ><span>ト</span><span>ナ</span><span>ニ</span><span>ヌ</span><span>ネ</span
+  ><span>ノ</span><span>ハ</span><span>ヒ</span><span>フ</span><span>ヘ</span
+  ><span>ホ</span>
+</div>
+
+
+<footer>
+    <p>&copy; 2026 - Construido con dedicación por Cristian Pastén</p>
+</footer>
+
+<div id="caseStudyModal" class="modal">
+    <div class="modal-content">
+        <span class="close-button" onclick="closeCaseStudy()">&times;</span>
+        <h2 class="logo">CASO DE ESTUDIO: <span>NEXUS GEAR</span></h2>
+        
+        <div class="case-study-grid">
+            <section>
+                <h3><i class="fas fa-info-circle"></i> Descripción</h3>
+                <p>Desarrollo de un sistema de gestión de inventario robusto para una tienda de periféricos gaming.</p>
+            </section>
+
+            <section>
+                <h3><i class="fas fa-exclamation-triangle"></i> Desafío Principal</h3>
+                <p>Lograr una arquitectura escalable que permitiera el control de existencias y manejo seguro de datos en tiempo real.</p>
+            </section>
+
+            <section>
+                <h3><i class="fas fa-lightbulb"></i> Solución Propuesta</h3>
+                <p>Implementación del patrón "DAO" (Data Access Object) con Java EE para separar la lógica de negocio de la persistencia en MySQL. [cite: 76]</p>
+            </section>
+
+            <section>
+                <h3><i class="fas fa-tools"></i> Herramientas Técnicas</h3>
+                <p>Java EE, MySQL, JSP/Servlets.</p>
+            </section>
+
+            <section>
+                <h3><i class="fas fa-chart-line"></i> Métricas de impacto</h3>
+                <p>Optimización del 40% en tiempos de consulta a base de datos y 100% de integridad en transacciones de stock.</p>
+            </section>
+
+            <section>
+                <h3><i class="fas fa-graduation-cap"></i> Habilidades técnicas aplicadas</h3>
+                <p>Dominio de la arquitectura multicapa y gestión avanzada de bases de datos relacionales.</p>
+            </section>
+        </div>
+
+        <div class="justification">
+            <h3>¿Por qué este proyecto?</h3>
+            <p>Elegí este proyecto porque representa mi crecimiento técnico más significativo al integrar backend complejo con una interfaz funcional. Es sin duda el antes y despues del recorrido.</p>
+        </div>
+    </div>
+</div>
+
+
+
+<script>function openCaseStudy() {
+    document.getElementById("caseStudyModal").style.display = "block";
+    document.body.style.overflow = "hidden"; // Evita scroll de fondo
+}
+
+function closeCaseStudy() {
+    document.getElementById("caseStudyModal").style.display = "none";
+    document.body.style.overflow = "auto";
+}
+
+// Cerrar si hacen clic fuera del cuadro
+window.onclick = function(event) {
+    let modal = document.getElementById("caseStudyModal");
+    if (event.target == modal) {
+        closeCaseStudy();
+    }
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
