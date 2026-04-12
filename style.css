@@ -302,7 +302,7 @@ body {
 
 
 .carousel-frame {
-    /* Mantenemos tus dimensiones */
+    /* Mantenemos dimensiones */
     width: 50% !important;
     max-width: 800px;
     padding: 2px; /* Este es el grosor del borde animado */
@@ -343,8 +343,8 @@ body {
     margin-left: 20px;
     font-size: 0.95rem;
     letter-spacing: 2px;
-    text-transform: uppercase; /* Para un look más profesional/tech */
-    font-family: 'Orbitron', sans-serif; /* Si usas la misma que el logo */
+    text-transform: uppercase; /* Para un look más profesional */
+    font-family: 'Orbitron', sans-serif; 
     transition: all 0.3s ease; /* Para que el brillo entre suave */
     position: relative;
     display: inline-block;
@@ -427,7 +427,7 @@ body {
     display: flex;
     justify-content: space-between; 
     align-items: center;
-    padding: 0 5%; /* Aumenté un poco el margen para que no pegue tanto a las orillas */
+    padding: 0 5%; 
     width: 100%;
     height: 60px; 
     position: fixed;
@@ -435,7 +435,6 @@ body {
     left: 0;
     z-index: 1000;
 
-    /* --- ESTO ES LO QUE FALTA --- */
     background-color: rgba(0, 0, 0, 0.8); /* Negro con 80% de opacidad */
     backdrop-filter: blur(8px); /* Esto le da el efecto 'glassmorphism' elegante */
     -webkit-backdrop-filter: blur(8px); /* Soporte para Safari */
@@ -606,7 +605,7 @@ section {
 }
 
 .social-icon:hover {
-    color: #00f2ff; /* El cian que usas en el borde neón */
+    color: #00f2ff; 
     text-shadow: 0 0 10px #00f2ff;
     transform: translateY(-3px);
 }
@@ -692,7 +691,7 @@ section {
 
 /* Títulos de las secciones dentro del modal (Descripción, Desafío, etc.) */
 .case-study-grid h3 {
-    color: #00f2ff; /* Mantenemos el cian neón para resaltar */
+    color: #00f2ff; 
     font-weight: bold;
     margin-bottom: 8px;
     text-transform: uppercase;
